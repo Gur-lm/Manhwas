@@ -80,7 +80,9 @@ button.on { background: var(--accent); color: var(--accent-ink); border-color: v
 .line:first-child { border-top: 0; }
 .line.sel { background: var(--accent-soft); }
 .nm { flex: 1; min-width: 0; color: var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 8px 0; }
-.chip.new { background: var(--ok-soft); color: var(--ok); }
+.chip.new { background: var(--ok-soft); color: var(--ok); display: inline-flex; align-items: center; gap: 4px; padding-right: 2px; }
+.chip.new.maybe { background: transparent; border: 1px dashed var(--ok); }
+.chip .x { min-height: 0; width: 22px; height: 22px; padding: 0; border: 0; background: transparent; color: inherit; font-size: 12px; border-radius: 50%; }
 .newn { font-family: var(--body); font-size: 11px; font-weight: 700; color: var(--ok); margin-left: 2px; }
 .newtab .n { color: var(--ok); opacity: 1; }
 .newtab.on .n { color: inherit; }
@@ -234,7 +236,9 @@ textarea { font: 12px ui-monospace, monospace; width: 100%; min-height: 70px; bo
 const NEWS = "__nouveautes";
 let news = null;
 function latestOf(s) { const n = news && news.series && news.series[s.id]; return n && n.latest ? n.latest : 0; }
-function isNew(s) { return latestOf(s) > s.chapter; }
+function isNew(s) { return latestOf(s) > Math.max(s.chapter, s.seen || 0); }
+function newsOf(s) { return (news && news.series && news.series[s.id]) || {}; }
+function guessed(s) { return newsOf(s).source === "mangaupdates"; }
 const KEY = "manhwa-pile-v1", KEY_COLS = "manhwa-pile-cols", KEY_SET = "manhwa-pile-settings";
 const DEFAULT_COLS = [{ id: "en-cours", name: "Manhwas en cours" }, { id: "hiatus", name: "Manhwas en hiatus" }, { id: "mangas", name: "Mangas" }];
 const SWATCHES = ["#5b9dff", "#1f5fff", "#8b5cf6", "#e0457b", "#f97316", "#eab308", "#22a06b", "#14b8a6"];
@@ -316,6 +320,9 @@ function editBlock(s) {
     <select id="c-${esc(s.id)}">${colOptions(s.col)}</select>
     <label for="u-${esc(s.id)}">Nouveau lien (le chapitre est détecté tout seul)</label>
     <input id="u-${esc(s.id)}" inputmode="url" placeholder="Colle le lien ici">
+    <label for="p-${esc(s.id)}">Page de la série, avec la liste des chapitres (pour détecter les sorties)</label>
+    <input id="p-${esc(s.id)}" inputmode="url" value="${esc(s.page || "")}" placeholder="${esc(newsOf(s).page || "Trouvée automatiquement si possible")}">
+    ${isNew(s) ? `<button data-act="dismiss">Masquer l'alerte « ch. ${fmtN(latestOf(s))} » : pas encore sorti</button>` : ""}
     <div class="row"><button data-act="save">Enregistrer</button><button data-act="del" class="danger">Supprimer</button></div>
   </div>`;
 }
@@ -367,7 +374,7 @@ function render() {
       return `<article class="card${selected.has(s.id) ? " sel" : ""}" data-id="${esc(s.id)}">
         <div class="top">${cb(s)}
           <div class="titles"><p class="title">${esc(s.title)}</p>
-            <div class="meta"><span>${esc(s.host)}</span>${isNew(s) ? `<span class="chip new">Ch. ${fmtN(latestOf(s))} dispo</span>` : ""}</div></div>
+            <div class="meta"><span>${esc(s.host)}</span>${isNew(s) ? `<span class="chip new${guessed(s) ? " maybe" : ""}" title="${guessed(s) ? "Selon MangaUpdates, à vérifier sur le site" : "Vu sur la page de la série"}">Ch. ${fmtN(latestOf(s))} ${guessed(s) ? "probable" : "dispo"}<button class="x" data-act="dismiss" aria-label="Masquer : ce chapitre n'est pas encore sorti">✕</button></span>` : ""}</div></div>
           <div class="ch"><span>Chapitre</span><b>${s.chapter}</b></div>
         </div>
                 <div class="row">
@@ -396,6 +403,7 @@ document.getElementById("list").addEventListener("click", e => {
   const host = el.closest("[data-id]"); const s = series.find(x => x.id === host.dataset.id); if (!s) return;
   const act = el.dataset.act;
   if (act === "pick") { el.checked ? selected.add(s.id) : selected.delete(s.id); host.classList.toggle("sel", el.checked); renderBar(); return; }
+  if (act === "dismiss") { e.preventDefault(); s.seen = latestOf(s); open = null; saveAll(); render(); toast("Alerte masquée. Elle reviendra au prochain chapitre détecté."); return; }
   if (act === "next") { if (selecting) { e.preventDefault(); return; } s.chapter += 1; s.updatedAt = Date.now(); saveAll(); setTimeout(render, 400); return; }
   if (act === "read") { if (selecting) { e.preventDefault(); return; } s.updatedAt = Date.now(); saveAll(); return; }
   e.preventDefault();
@@ -407,6 +415,9 @@ document.getElementById("list").addEventListener("click", e => {
   } else if (act === "more") { open = open === s.id ? null : s.id; render(); }
   else if (act === "save") {
     const t = document.getElementById("t-" + s.id).value.trim(); if (t) s.title = t;
+    const pg = document.getElementById("p-" + s.id).value.trim();
+    if (pg && !parseUrl(pg)) { toast("La page de la série doit commencer par https://"); return; }
+    if (pg) s.page = parseUrl(pg).url; else delete s.page;
     s.col = document.getElementById("c-" + s.id).value;
     const v = document.getElementById("u-" + s.id).value.trim();
     if (v) {
@@ -582,7 +593,7 @@ async function loadNews() {
   try { const r = await fetch(newsUrl() + "?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return; const d = await r.json(); if (d && d.series) { news = d; store("manhwa-pile-news", d); render(); } } catch (e) {}
 }
 document.getElementById("suiviBtn").addEventListener("click", async () => {
-  const code = JSON.stringify(series.map(s => ({ id: s.id, title: s.title, chapter: s.chapter, template: s.template || "", url: s.url })), null, 1);
+  const code = suiviText();
   const area = document.getElementById("suiviOut"); area.value = code;
   try { await navigator.clipboard.writeText(code); toast("Liste de suivi copiée"); } catch (e) { area.select(); toast("Sélectionne le texte et copie-le"); }
 });
@@ -648,8 +659,8 @@ function merge(remote) {
   if (settings.cur !== NEWS && !cols.some(c => c.id === settings.cur)) settings.cur = cols[0].id;
   return changed;
 }
-function suiviText() { return JSON.stringify(series.map(s => ({ id: s.id, title: s.title, chapter: s.chapter, template: s.template || "", url: s.url, ...(s.mu ? { mu: s.mu } : {}) })), null, 1) + "\n"; }
-function suiviSig() { return JSON.stringify(series.map(s => [s.id, s.title, s.template || "", s.auto ? "" : s.url, s.mu || ""]).sort()); }
+function suiviText() { return JSON.stringify(series.map(s => ({ id: s.id, title: s.title, chapter: s.chapter, template: s.template || "", url: s.url, ...(s.page ? { page: s.page } : {}), ...(s.mu ? { mu: s.mu } : {}) })), null, 1) + "\n"; }
+function suiviSig() { return JSON.stringify(series.map(s => [s.id, s.title, s.template || "", s.auto ? "" : s.url, s.mu || "", s.page || ""]).sort()); }
 let syncing = false, pushTimer = null;
 function schedulePush() { clearTimeout(pushTimer); pushTimer = setTimeout(() => sync(), 2500); }
 async function sync(manual) {

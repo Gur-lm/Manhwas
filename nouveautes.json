@@ -1,164 +1,138 @@
 {
- "updated": "2026-12-14T01:08:12.915Z",
+ "updated": "2026-12-14T11:54:22.302Z",
+ "v": 3,
  "series": {
   "deadbeat-noble": {
    "title": "Deadbeat Noble",
    "latest": 172,
    "source": "mangaupdates",
+   "page": null,
    "muId": 43476221806,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 172,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
    "latest": 104,
    "source": "mangaupdates",
+   "page": null,
    "muId": 60206220532,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 104,
-   "muV": 2,
-   "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Page de la série introuvable · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
    "latest": 197,
    "source": "mangaupdates",
+   "page": null,
    "muId": 32357730076,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 197,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
-   "latest": 944,
+   "latest": 936,
    "source": "mangaupdates",
+   "page": null,
    "muId": 3668846298,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 936,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
    "latest": 150,
    "source": "mangaupdates",
+   "page": null,
    "muId": 63958220672,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 150,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
    "latest": 342,
    "source": "mangaupdates",
+   "page": null,
    "muId": 114563652,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 342,
-   "muV": 2,
-   "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "overgeared": {
    "title": "Overgeared",
    "latest": 346,
    "source": "mangaupdates",
+   "page": null,
    "muId": 70540119793,
-   "muBase": {
-    "mu": 24,
-    "ch": 346
-   },
    "muRaw": 24,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé · Numérotation MangaUpdates décalée (24), seules ses nouvelles sorties comptent",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
    "latest": 273,
-   "source": "site",
+   "source": "page",
+   "page": "https://kingofshojo.com/manga/rankers-return-remake/",
    "muId": null,
-   "muBase": null,
    "muRaw": null,
-   "muV": 2,
+   "v": 3,
    "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
    "latest": 167,
-   "source": "site",
+   "source": "page",
+   "page": "https://www.mgeko.cc/manga/the-great-mage-of-the-hero-s-party-reincarnates/",
    "muId": null,
-   "muBase": null,
    "muRaw": null,
-   "muV": 2,
+   "v": 3,
    "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
    "latest": 151,
-   "source": "site",
+   "source": "page",
+   "page": "https://www.mgeko.cc/manga/the-player-hides-his-past/",
    "muId": null,
-   "muBase": null,
    "muRaw": null,
-   "muV": 2,
+   "v": 3,
    "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
    "latest": 157,
    "source": "mangaupdates",
+   "page": null,
    "muId": 33457087483,
-   "muBase": {
-    "mu": 0,
-    "ch": 0
-   },
    "muRaw": 157,
-   "muV": 2,
-   "note": "",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
    "latest": 282,
    "source": "mangaupdates",
+   "page": null,
    "muId": 12600089717,
-   "muBase": {
-    "mu": 231,
-    "ch": 282
-   },
    "muRaw": 231,
-   "muV": 2,
-   "note": "Le site bloque les robots · MangaUpdates utilisé · Numérotation MangaUpdates décalée (231), seules ses nouvelles sorties comptent",
-   "checked": "2026-12-14T01:08:12.915Z"
+   "v": 3,
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-14T11:54:22.302Z"
   }
  },
  "events": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:29:51.691Z",
+ "updated": "2026-12-16T08:42:46.237Z",
  "v": 3,
  "series": {
   "deadbeat-noble": {
@@ -11,7 +11,7 @@
    "muRaw": 172,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
@@ -22,18 +22,18 @@
    "muRaw": 104,
    "v": 3,
    "note": "Page de la série introuvable · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
-   "latest": 197,
+   "latest": 198,
    "source": "mangaupdates",
    "page": null,
    "muId": 32357730076,
-   "muRaw": 197,
+   "muRaw": 198,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
@@ -44,7 +44,7 @@
    "muRaw": 936,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
@@ -55,7 +55,7 @@
    "muRaw": 150,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
@@ -66,7 +66,7 @@
    "muRaw": 342,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "overgeared": {
    "title": "Overgeared",
@@ -77,18 +77,18 @@
    "muRaw": 24,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
-   "latest": 273,
+   "latest": 274,
    "source": "page",
    "page": "https://kingofshojo.com/manga/rankers-return-remake/",
    "muId": null,
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
@@ -99,7 +99,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
@@ -110,7 +110,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
@@ -121,7 +121,7 @@
    "muRaw": 157,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -132,10 +132,26 @@
    "muRaw": 231,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-15T15:29:51.691Z"
+   "checked": "2026-12-16T08:42:46.237Z"
   }
  },
  "events": [
+  {
+   "id": "ranker-s-return-remake",
+   "title": "Ranker’s Return (Remake)",
+   "chapter": 274,
+   "date": "2026-12-16T08:42:46.237Z",
+   "link": "https://kingofshojo.com/rankers-return-remake-chapter-274/",
+   "source": "page"
+  },
+  {
+   "id": "infinite-mage",
+   "title": "Infinite Mage",
+   "chapter": 198,
+   "date": "2026-12-16T08:42:46.237Z",
+   "link": "https://www.toongod.org/webtoon/infinite-mage/chapter-198/",
+   "source": "mangaupdates"
+  },
   {
    "id": "the-great-mage-of-the-hero-s-party-reincarnates",
    "title": "The Great Mage of the Hero’s Party Reincarnates",

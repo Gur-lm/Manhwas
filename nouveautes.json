@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:18:01.363Z",
+ "updated": "2026-12-18T19:51:27.454Z",
  "v": 3,
  "series": {
   "deadbeat-noble": {
@@ -12,11 +12,11 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
-   "latest": 104,
+   "latest": 105,
    "source": "miroir",
    "page": null,
    "mirror": "https://kingofshojo.com/manga/im-going-to-destroy-this-country/",
@@ -24,7 +24,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Page de la série introuvable · lu sur kingofshojo.com",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
@@ -36,7 +36,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
@@ -48,7 +48,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
@@ -60,7 +60,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
@@ -72,11 +72,11 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "overgeared": {
    "title": "Overgeared",
-   "latest": 352,
+   "latest": 353,
    "source": "miroir",
    "page": null,
    "mirror": "https://kingofshojo.com/manga/overgeared/",
@@ -84,7 +84,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
@@ -96,7 +96,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
@@ -108,7 +108,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
@@ -120,7 +120,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
@@ -132,7 +132,7 @@
    "muRaw": 157,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -144,10 +144,26 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-18T14:18:01.363Z"
+   "checked": "2026-12-18T19:51:27.454Z"
   }
  },
  "events": [
+  {
+   "id": "overgeared",
+   "title": "Overgeared",
+   "chapter": 353,
+   "date": "2026-12-18T19:51:27.454Z",
+   "link": "https://www.toongod.org/webtoon/overgeared-manhwa-bgaabc/chapter-353/",
+   "source": "miroir"
+  },
+  {
+   "id": "i-m-going-to-destroy-this-country",
+   "title": "I’m Going to Destroy This Country",
+   "chapter": 105,
+   "date": "2026-12-18T19:51:27.454Z",
+   "link": "https://roliascan.com/read/i-m-going-to-destroy-this-country/ch100-351833/",
+   "source": "miroir"
+  },
   {
    "id": "top-tier-providence-secretly-cultivate-for-a-thousand-years",
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",

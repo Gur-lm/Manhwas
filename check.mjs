@@ -85,6 +85,39 @@ async function checkPage(s, before, floor) {
   return { ok: false, blocked: sawBlock, note: sawBlock ? "Le site bloque les robots" : tried ? "Page de la série introuvable" : "" };
 }
 
+// ---------- 1 bis) Sites miroirs qui acceptent les robots ----------
+// Quand ton site bloque, on lit la même série sur un autre site de lecture.
+const MIRRORS = ["https://www.mgeko.cc/manga/{slug}/", "https://kingofshojo.com/manga/{slug}/"];
+function mirrorSlugs(s) {
+  const out = [];
+  const add = x => { x = (x || "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, ""); if (x.length > 3 && !out.includes(x)) out.push(x); };
+  add(s.title.normalize("NFD").replace(/[’']/g, "").replace(/[^A-Za-z0-9]+/g, "-"));
+  add(s.title.normalize("NFD").replace(/[’']/g, "-").replace(/[^A-Za-z0-9-]+/g, "-"));
+  try {
+    const segs = new URL(s.url || s.template.replace("{n}", 1)).pathname.split("/").filter(Boolean);
+    const i = segs.findIndex(x => CH_IN_URL.test(x));
+    if (i > 0) { const g = segs[i - 1]; add(g); add(g.replace(/-\d+$/, "")); add(g.replace(/-(manhwa|manhua|webtoon|comic)-?[a-z0-9]*$/, "")); }
+  } catch {}
+  return out.slice(0, 4);
+}
+async function checkMirrors(s, before, floor) {
+  const words = slugWords(s);
+  const pages = before.mirror ? [before.mirror] : [];
+  for (const m of MIRRORS) for (const sl of mirrorSlugs(s)) { const u = m.replace("{slug}", sl); if (!pages.includes(u)) pages.push(u); }
+  for (const page of pages.slice(0, 9)) {
+    if (new URL(page).hostname === new URL(s.url || s.template).hostname) continue;
+    const p = await get(page);
+    await sleep(700);
+    if (blocked(p) || p.status !== 200 || p.body.length < 1500) continue;
+    let nums = chaptersIn(p.body, p.url, words).filter(n => n > 0 && n <= Math.max(floor, 1) + 60);
+    if (nums.length < 2) continue;
+    const latest = Math.max(...nums);
+    if (floor && latest < floor - 5) continue;
+    return { ok: true, latest, mirror: p.url };
+  }
+  return { ok: false };
+}
+
 // ---------- 2) Le chapitre suivant existe-t-il ? ----------
 function chapterPageOk(p, n) {
   if (p.status !== 200 || p.body.length < 1500 || blocked(p)) return false;
@@ -144,7 +177,8 @@ async function checkMU(s, before, floor, prevRaw) {
   const raw = await muLatest(id);
   if (!raw) return { ok: false, muId: id, note: "Aucune sortie trouvée sur MangaUpdates" };
   let latest;
-  if (prevRaw) latest = floor + Math.max(0, raw - prevRaw);           // +1 sortie sur MangaUpdates = +1 chapitre
+  const jump = raw - prevRaw;
+  if (prevRaw) latest = jump > 0 && jump <= 5 ? floor + jump : floor;   // +1 sortie sur MangaUpdates = +1 chapitre (un saut énorme = erreur, ignoré)
   else latest = raw >= floor && raw <= floor + 3 ? raw : floor;       // premier passage : on ne croit MangaUpdates que s'il est cohérent
   return { ok: true, latest, muId: id, muRaw: raw };
 }
@@ -169,9 +203,10 @@ for (const s of suivi) {
   let r = await checkPage(s, before, floor), source = "page";
   const siteNote = r.ok ? "" : r.note;
   if (!r.ok && !r.blocked && s.template && floor > 0) { const n = await checkNext(s, floor); if (n.ok) { r = n; source = "site"; } else if (n.blocked) r.blocked = true; }
+  if (!r.ok) { const m = await checkMirrors(s, before, floor); if (m.ok) { r = m; source = "miroir"; r.note = siteNote ? siteNote + " · lu sur " + new URL(m.mirror).hostname.replace(/^www\./, "") : ""; } }
   if (!r.ok) { r = await checkMU(s, before, floor, prevRaw); source = "mangaupdates"; r.note = [siteNote, "MangaUpdates utilisé, à vérifier", r.note].filter(Boolean).join(" · "); }
   const latest = r.ok ? Math.max(r.latest, floor) : floor;
-  out.series[s.id] = { title: s.title, latest, source: r.ok ? source : "", page: r.page || before.page || null, muId: r.muId || before.muId || null, muRaw: r.muRaw || null, v: V, note: r.note || "", checked: out.updated };
+  out.series[s.id] = { title: s.title, latest, source: r.ok ? source : "", page: r.page || before.page || null, mirror: r.mirror || before.mirror || null, muId: r.muId || before.muId || null, muRaw: r.muRaw || null, v: V, note: r.note || "", checked: out.updated };
   if (r.ok && latest > floor) {
     const link = s.template ? s.template.replace("{n}", latest) : (r.page || s.url || "");
     if (!out.events.some(e => e.id === s.id && e.chapter === latest)) out.events.unshift({ id: s.id, title: s.title, chapter: latest, date: out.updated, link, source });

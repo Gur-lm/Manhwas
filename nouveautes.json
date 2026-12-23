@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:29:02.339Z",
+ "updated": "2026-12-23T10:29:17.512Z",
  "v": 3,
  "series": {
   "deadbeat-noble": {
@@ -12,7 +12,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
@@ -24,19 +24,19 @@
    "muRaw": null,
    "v": 3,
    "note": "Page de la série introuvable · lu sur kingofshojo.com",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
    "latest": 198,
    "source": "miroir",
    "page": null,
-   "mirror": "https://www.mgeko.cc/manga/infinite-mage/",
+   "mirror": "https://kingofshojo.com/manga/infinite-mage/",
    "muId": 32357730076,
    "muRaw": null,
    "v": 3,
-   "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "note": "Le site bloque les robots · lu sur kingofshojo.com",
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
@@ -48,19 +48,19 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
    "latest": 150,
    "source": "miroir",
    "page": null,
-   "mirror": "https://www.mgeko.cc/manga/mr-devourer-please-act-like-a-final-boss/",
+   "mirror": "https://kingofshojo.com/manga/mr-devourer-please-act-like-a-final-boss/",
    "muId": 63958220672,
    "muRaw": null,
    "v": 3,
-   "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "note": "Le site bloque les robots · lu sur kingofshojo.com",
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
@@ -72,7 +72,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "overgeared": {
    "title": "Overgeared",
@@ -84,7 +84,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
@@ -96,31 +96,31 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
    "latest": 168,
-   "source": "page",
+   "source": "miroir",
    "page": "https://www.mgeko.cc/manga/the-great-mage-of-the-hero-s-party-reincarnates/",
-   "mirror": null,
+   "mirror": "https://kingofshojo.com/manga/the-great-mage-of-the-heros-party-reincarnates/",
    "muId": null,
    "muRaw": null,
    "v": 3,
-   "note": "",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "note": "Le site bloque les robots · lu sur kingofshojo.com",
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
-   "latest": 151,
-   "source": "page",
+   "latest": 152,
+   "source": "miroir",
    "page": "https://www.mgeko.cc/manga/the-player-hides-his-past/",
-   "mirror": null,
+   "mirror": "https://kingofshojo.com/manga/the-player-hides-his-past/",
    "muId": null,
    "muRaw": null,
    "v": 3,
-   "note": "",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "note": "Le site bloque les robots · lu sur kingofshojo.com",
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
@@ -132,22 +132,30 @@
    "muRaw": 158,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "checked": "2026-12-23T10:29:17.512Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
    "latest": 291,
-   "source": "miroir",
+   "source": "mangaupdates",
    "page": null,
    "mirror": "https://www.mgeko.cc/manga/top-tier-providence-secretly-cultivate-for-a-thousand-years/",
    "muId": 12600089717,
-   "muRaw": null,
+   "muRaw": 231,
    "v": 3,
-   "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-23T01:29:02.339Z"
+   "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
+   "checked": "2026-12-23T10:29:17.512Z"
   }
  },
  "events": [
+  {
+   "id": "the-player-hides-his-past",
+   "title": "The Player Hides His Past",
+   "chapter": 152,
+   "date": "2026-12-23T10:29:17.512Z",
+   "link": "https://www.mgeko.cc/reader/en/the-player-hides-his-past-chapter-152-eng-li/",
+   "source": "miroir"
+  },
   {
    "id": "top-tier-providence-secretly-cultivate-for-a-thousand-years",
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -574,13 +582,6 @@
    "chapter": 150,
    "date": "2026-11-07T19:09:59.350Z",
    "link": "https://www.toongod.org/webtoon/mr-devourer-please-act-like-a-final-boss/chapter-150/"
-  },
-  {
-   "id": "deadbeat-noble",
-   "title": "Deadbeat Noble",
-   "chapter": 167,
-   "date": "2026-11-07T07:26:36.051Z",
-   "link": "https://www.toongod.org/webtoon/reformation-of-the-deadbeat-noble/chapter-167/"
   }
  ]
 }

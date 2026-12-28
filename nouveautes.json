@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T11:55:30.303Z",
+ "updated": "2026-12-28T22:45:14.809Z",
  "v": 3,
  "series": {
   "deadbeat-noble": {
    "title": "Deadbeat Noble",
-   "latest": 173,
+   "latest": 174,
    "source": "miroir",
    "page": null,
    "mirror": "https://kingofshojo.com/manga/reformation-of-the-deadbeat-noble/",
@@ -12,7 +12,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
@@ -24,7 +24,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Page de la série introuvable · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
@@ -36,7 +36,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
@@ -48,7 +48,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
@@ -60,11 +60,11 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
-   "latest": 343,
+   "latest": 344,
    "source": "miroir",
    "page": null,
    "mirror": "https://kingofshojo.com/manga/nano-machine/",
@@ -72,7 +72,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "overgeared": {
    "title": "Overgeared",
@@ -84,7 +84,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
@@ -96,7 +96,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
@@ -108,7 +108,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
@@ -120,7 +120,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
@@ -132,7 +132,7 @@
    "muRaw": 158,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -144,10 +144,26 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-28T11:55:30.303Z"
+   "checked": "2026-12-28T22:45:14.809Z"
   }
  },
  "events": [
+  {
+   "id": "nano-machine",
+   "title": "Nano Machine",
+   "chapter": 344,
+   "date": "2026-12-28T22:45:14.809Z",
+   "link": "https://comix.to/title/grmvg-nano-machine/11587182-chapter-336?cmid=2395292",
+   "source": "miroir"
+  },
+  {
+   "id": "deadbeat-noble",
+   "title": "Deadbeat Noble",
+   "chapter": 174,
+   "date": "2026-12-28T22:45:14.809Z",
+   "link": "https://www.toongod.org/webtoon/reformation-of-the-deadbeat-noble/chapter-174/",
+   "source": "miroir"
+  },
   {
    "id": "the-great-mage-of-the-hero-s-party-reincarnates",
    "title": "The Great Mage of the Hero’s Party Reincarnates",
@@ -574,20 +590,6 @@
    "chapter": 338,
    "date": "2026-11-13T04:19:57.298Z",
    "link": "https://comix.to/title/grmvg-nano-machine/11587182-chapter-336?cmid=2395292"
-  },
-  {
-   "id": "infinite-mage",
-   "title": "Infinite Mage",
-   "chapter": 193,
-   "date": "2026-11-11T04:20:13.657Z",
-   "link": "https://www.toongod.org/webtoon/infinite-mage/chapter-193/"
-  },
-  {
-   "id": "ranker-s-return-remake",
-   "title": "Ranker’s Return (Remake)",
-   "chapter": 269,
-   "date": "2026-11-10T19:22:39.536Z",
-   "link": "https://kingofshojo.com/rankers-return-remake-chapter-269/"
   }
  ]
 }

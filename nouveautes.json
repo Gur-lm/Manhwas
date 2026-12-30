@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:47:05.664Z",
+ "updated": "2026-12-30T06:52:12.954Z",
  "v": 3,
  "series": {
   "deadbeat-noble": {
@@ -12,7 +12,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "i-m-going-to-destroy-this-country": {
    "title": "I’m Going to Destroy This Country",
@@ -24,7 +24,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Page de la série introuvable · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "infinite-mage": {
    "title": "Infinite Mage",
@@ -36,7 +36,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "magic-emperor": {
    "title": "Magic Emperor",
@@ -48,7 +48,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "mr-devourer-please-act-like-a-final-boss": {
    "title": "Mr Devourer, Please Act Like a Final Boss",
@@ -60,7 +60,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "nano-machine": {
    "title": "Nano Machine",
@@ -72,7 +72,7 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "overgeared": {
    "title": "Overgeared",
@@ -84,11 +84,11 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur kingofshojo.com",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "ranker-s-return-remake": {
    "title": "Ranker’s Return (Remake)",
-   "latest": 275,
+   "latest": 276,
    "source": "page",
    "page": "https://kingofshojo.com/manga/rankers-return-remake/",
    "mirror": null,
@@ -96,7 +96,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "the-great-mage-of-the-hero-s-party-reincarnates": {
    "title": "The Great Mage of the Hero’s Party Reincarnates",
@@ -108,7 +108,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "the-player-hides-his-past": {
    "title": "The Player Hides His Past",
@@ -120,7 +120,7 @@
    "muRaw": null,
    "v": 3,
    "note": "",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "the-top-dungeon-farmer": {
    "title": "The Top Dungeon Farmer",
@@ -132,7 +132,7 @@
    "muRaw": 159,
    "v": 3,
    "note": "Le site bloque les robots · MangaUpdates utilisé, à vérifier",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   },
   "top-tier-providence-secretly-cultivate-for-a-thousand-years": {
    "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
@@ -144,10 +144,18 @@
    "muRaw": null,
    "v": 3,
    "note": "Le site bloque les robots · lu sur mgeko.cc",
-   "checked": "2026-12-29T23:47:05.664Z"
+   "checked": "2026-12-30T06:52:12.954Z"
   }
  },
  "events": [
+  {
+   "id": "ranker-s-return-remake",
+   "title": "Ranker’s Return (Remake)",
+   "chapter": 276,
+   "date": "2026-12-30T06:52:12.954Z",
+   "link": "https://kingofshojo.com/rankers-return-remake-chapter-276/",
+   "source": "page"
+  },
   {
    "id": "the-top-dungeon-farmer",
    "title": "The Top Dungeon Farmer",
@@ -584,13 +592,6 @@
    "chapter": 168,
    "date": "2026-11-14T15:58:36.699Z",
    "link": "https://www.toongod.org/webtoon/reformation-of-the-deadbeat-noble/chapter-168/"
-  },
-  {
-   "id": "the-top-dungeon-farmer",
-   "title": "The Top Dungeon Farmer",
-   "chapter": 152,
-   "date": "2026-11-14T07:28:49.767Z",
-   "link": "https://comix.to/title/y77r-the-top-dungeon-farmer/11545851-chapter-148"
   }
  ]
 }
